@@ -152,3 +152,7 @@ code {
   height: auto;
   background-color: rgb(71, 71, 237);
 }
+main{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}

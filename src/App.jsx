@@ -1,15 +1,19 @@
 import { useState } from 'react'
 import GeneralSectio from './sections/GeneralInformation'
 import EducationSectio from './sections/EducationalExperience'
+import PracticalExperience from './sections/PracticalExperience.jsx'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
+ const [generalInfo,setGeneralInfo]=useState({name:"",email:"",tel:""})
+ const [eduInfo,setEduInfo]=useState({university:"",department:"",graduationYear:""})
+ const [practicalInfo,setpracticalInfo]=useState({companyName:"",positionTitle:"",responsibilities:"",dateFrom:"",dateUntil:""}) 
+ 
+ return (
     <>
-  <GeneralSectio></GeneralSectio>
-  <EducationSectio></EducationSectio>
+  <GeneralSectio generalInfo={generalInfo} setGeneralInfo={setGeneralInfo}></GeneralSectio>
+  <EducationSectio eduInfo={eduInfo} setEduInfo={setEduInfo}></EducationSectio>
+  <PracticalExperience practicalInfo={practicalInfo} setpracticalInfo={setpracticalInfo}></PracticalExperience> 
     </>
   )
 }

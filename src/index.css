@@ -110,17 +110,45 @@ code {
   background: var(--code-bg);
 } */
 
-.generalInfoSection{
+/* .generalInfoSection{
   border: ;
-}
+} */
 .name{
   display: flex;
   flex-direction: column;
   margin: 10px;
   justify-content:center;
+  gap: 10px;
 }
 .edu{
     display: flex;
   flex-direction: column;
     margin: 10px;
+      gap: 10px;
+
+}
+.prac{
+    display: flex;
+  flex-direction: column;
+    margin: 10px;
+      gap: 10px;
+
+}
+.experience-entry  div{
+  display: flex;
+  flex-direction: row;
+  gap:0.1em
+}
+.edu div{
+  display: flex;
+  gap:0.1em
+}
+.name div{
+  display: flex;
+  gap:0.1em
+}
+.submitBtn{
+  width: 10em;
+  height: auto;
+  background-color: rgb(71, 71, 237);
 }
